@@ -1,1 +1,1 @@
-# Welcome to the gramatica wiki!
+# Welcome to the gramatica wiki
