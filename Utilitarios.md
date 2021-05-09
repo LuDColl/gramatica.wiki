@@ -18,7 +18,9 @@ Visualizar Branches: `git branche`
 
 Adicionar todos os arquivos para a linha do tempo: `git add -A`
 
-Criar ponto na linha do tempo com comentário: `git commit -m`
+Criar ponto na linha do tempo com comentário: `git commit -m '<mensagem>'`
+
+Publicar todas a branches no repositório remoto: `git push --all`
 
 ## Git Flow
 
