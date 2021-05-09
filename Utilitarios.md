@@ -1,5 +1,3 @@
-# Utilitários
-
 Troque **\<nome>** ou qualquer outro caso em **\<>** por qualquer texto como desejar, desde que seja didático e de fácil interpretação.
 
 Também troque tudo que estiver dentro de **[]** é uma lista de parâmetros aceitos para o comando especidicado.
